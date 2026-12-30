@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Image Gallery | Week 2 Assignment 1</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <h1>Interactive Image Gallery</h1>
+        <p>Click any image to view it in full-screen lightbox mode.</p>
+        <nav class="main-nav">
+            <a href="index.html">Practice (All 4)</a>
+            <a href="gallery.html" class="active">Assignment 1: Image Gallery</a>
+            <a href="clock.html">Assignment 2: Clock &amp; Countdown</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="gallery-grid" id="gallery">
+            <div class="gallery-item">
+                <img src="https://picsum.photos/id/1018/600/400" alt="Mountain Landscape">
+                <div class="caption">Mountain Landscape</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://picsum.photos/id/1015/600/400" alt="River Valley">
+                <div class="caption">River Valley</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://picsum.photos/id/1025/600/400" alt="Golden Forest">
+                <div class="caption">Golden Forest</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://picsum.photos/id/1039/600/400" alt="Misty Waterfall">
+                <div class="caption">Misty Waterfall</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://picsum.photos/id/1043/600/400" alt="Peaceful Lake">
+                <div class="caption">Peaceful Lake</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://picsum.photos/id/1050/600/400" alt="Coastal Cliff">
+                <div class="caption">Coastal Cliff</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://picsum.photos/id/106/600/400" alt="Spring Blossoms">
+                <div class="caption">Spring Blossoms</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://picsum.photos/id/167/600/400" alt="Autumn Leaves">
+                <div class="caption">Autumn Leaves</div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <button class="close-btn" id="closeBtn" aria-label="Close lightbox">&times;</button>
+        <img id="lightboxImg" src="" alt="">
+        <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Sharanya Mochi | Week 2 – Interactive Image Gallery</p>
+    </footer>
+
+    <script src="gallery.js"></script>
+</body>
+</html>

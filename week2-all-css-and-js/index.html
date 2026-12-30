@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Week 2 – CSS & Basic JavaScript (All Projects)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <h1>Week 2 – CSS &amp; Basic JavaScript</h1>
+        <p>All Practice Questions &amp; Assignments in one place</p>
+        <nav class="main-nav">
+            <a href="index.html" class="active">Practice (All 4)</a>
+            <a href="gallery.html">Assignment 1: Image Gallery</a>
+            <a href="clock.html">Assignment 2: Clock &amp; Countdown</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <!-- Practice 1: Background Color & Custom Fonts -->
+        <section class="card">
+            <h2>1. Background Color &amp; Custom Fonts</h2>
+            <p class="font-demo">
+                This page uses a soft background color (<code>#eef2ff</code>) paired with
+                <strong>Playfair Display</strong> for headings and <strong>Poppins</strong> for body text.
+            </p>
+        </section>
+
+        <!-- Practice 2: Flexbox Centering -->
+        <section class="card">
+            <h2>2. Flexbox Vertical &amp; Horizontal Centering</h2>
+            <div class="flex-demo">
+                <div class="centered-box">
+                    <h3>Centered with Flexbox</h3>
+                    <p>Using <code>display: flex</code>, <code>justify-content: center</code>, and <code>align-items: center</code>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Practice 3: Responsive 3-Column CSS Grid -->
+        <section class="card">
+            <h2>3. Responsive 3-Column CSS Grid</h2>
+            <div class="grid-3">
+                <div class="grid-item">
+                    <h3>Column 1</h3>
+                    <p>Equal-width column created with <code>repeat(3, 1fr)</code>.</p>
+                </div>
+                <div class="grid-item">
+                    <h3>Column 2</h3>
+                    <p>Automatically spaced with the CSS <code>gap</code> property.</p>
+                </div>
+                <div class="grid-item">
+                    <h3>Column 3</h3>
+                    <p>Adapts to 2 columns on tablet and 1 column on mobile.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Practice 4: Hover Effects on Buttons & Links -->
+        <section class="card">
+            <h2>4. Hover Effects on Buttons &amp; Links</h2>
+            <div class="hover-demo">
+                <button class="btn-solid">Solid Hover Button</button>
+                <button class="btn-outline">Outline Hover Button</button>
+                <a href="gallery.html" class="fancy-link">Open Image Gallery &rarr;</a>
+                <a href="clock.html" class="fancy-link">Open Clock &amp; Countdown &rarr;</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Sharanya Mochi | Week 2 – Web Development</p>
+    </footer>
+
+</body>
+</html>

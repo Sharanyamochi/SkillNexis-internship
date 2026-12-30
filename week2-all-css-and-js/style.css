@@ -1,0 +1,410 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', 'Segoe UI', Tahoma, sans-serif;
+    background-color: #eef2ff;
+    color: #1e293b;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header & Navigation */
+.site-header {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: #ffffff;
+    text-align: center;
+    padding: 2rem 1.5rem 1.5rem;
+}
+
+.site-header h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 2rem;
+    margin-bottom: 0.3rem;
+}
+
+.site-header p {
+    color: #dbeafe;
+    font-size: 0.98rem;
+    margin-bottom: 1.25rem;
+}
+
+.main-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.main-nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.92rem;
+    padding: 0.45rem 1rem;
+    border-radius: 6px;
+    background-color: rgba(255, 255, 255, 0.12);
+    transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    background-color: rgba(255, 255, 255, 0.28);
+    transform: translateY(-2px);
+}
+
+/* Main Layout */
+.container {
+    max-width: 1000px;
+    width: 100%;
+    margin: 2rem auto;
+    padding: 0 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    flex: 1;
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 1.75rem 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(30, 58, 138, 0.08);
+}
+
+.card h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    color: #1e3a8a;
+    font-size: 1.35rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+code {
+    background-color: #f1f5f9;
+    padding: 0.1rem 0.35rem;
+    border-radius: 4px;
+    font-size: 0.9em;
+    color: #0f172a;
+}
+
+/* Practice 2: Flexbox Centering */
+.flex-demo {
+    background-color: #f0f9ff;
+    border: 2px dashed #93c5fd;
+    border-radius: 10px;
+    height: 220px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+
+.centered-box {
+    background-color: #ffffff;
+    padding: 1.25rem 1.75rem;
+    border-radius: 10px;
+    text-align: center;
+    border-top: 4px solid #2563eb;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+    max-width: 380px;
+}
+
+.centered-box h3 {
+    color: #1e3a8a;
+    margin-bottom: 0.35rem;
+}
+
+/* Practice 3: Responsive 3-Column Grid */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+}
+
+.grid-item {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 1.25rem;
+}
+
+.grid-item h3 {
+    color: #2563eb;
+    margin-bottom: 0.35rem;
+}
+
+@media (max-width: 768px) {
+    .grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 520px) {
+    .grid-3 {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Practice 4: Hover Effects */
+.hover-demo {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+.btn-solid {
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    font-family: inherit;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
+}
+
+.btn-solid:hover {
+    background-color: #1e40af;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(30, 64, 175, 0.3);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #2563eb;
+    border: 2px solid #2563eb;
+    padding: 0.65rem 1.4rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    font-family: inherit;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.btn-outline:hover {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+.fancy-link {
+    position: relative;
+    color: #1e3a8a;
+    text-decoration: none;
+    font-weight: 600;
+    padding-bottom: 3px;
+    transition: color 0.2s ease;
+}
+
+.fancy-link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: #2563eb;
+    transition: width 0.3s ease;
+}
+
+.fancy-link:hover {
+    color: #2563eb;
+}
+
+.fancy-link:hover::after {
+    width: 100%;
+}
+
+/* Footer */
+.site-footer {
+    text-align: center;
+    padding: 1.25rem;
+    background-color: #1e293b;
+    color: #cbd5e1;
+    font-size: 0.88rem;
+    margin-top: 2rem;
+}
+
+/* Assignment 1: Image Gallery */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.25rem;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 10px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(30, 58, 138, 0.2);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+.caption {
+    padding: 0.7rem 0.9rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #374151;
+    text-align: center;
+}
+
+.lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(15, 23, 42, 0.92);
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 1.5rem;
+    z-index: 1000;
+}
+
+.lightbox.active {
+    display: flex;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 78vh;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.lightbox-caption {
+    color: #f9fafb;
+    margin-top: 1rem;
+    font-size: 1.05rem;
+    font-weight: 500;
+}
+
+.close-btn {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 2.5rem;
+    color: #ffffff;
+    background: none;
+    border: none;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.close-btn:hover {
+    color: #60a5fa;
+}
+
+/* Assignment 2: Digital Clock & Countdown */
+.clock-body {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a, #2563eb);
+    color: #ffffff;
+}
+
+.clock-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 16px;
+    padding: 2rem 2.25rem;
+    text-align: center;
+    width: 100%;
+    max-width: 560px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+}
+
+.glass-card h2 {
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #bfdbfe;
+    margin-bottom: 0.75rem;
+}
+
+.clock-display {
+    font-size: 3.4rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    font-variant-numeric: tabular-nums;
+}
+
+.date-display {
+    margin-top: 0.4rem;
+    font-size: 1rem;
+    color: #e0f2fe;
+}
+
+.countdown-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
+.time-box {
+    background: rgba(15, 23, 42, 0.45);
+    padding: 0.9rem 0.5rem;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.time-box span {
+    display: block;
+    font-size: 2rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+.time-box small {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #93c5fd;
+}
+
+.countdown-message {
+    margin-top: 1rem;
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #fde047;
+}
+
+@media (max-width: 480px) {
+    .clock-display { font-size: 2.4rem; }
+    .countdown-grid { grid-template-columns: repeat(2, 1fr); }
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock & New Year Countdown | Week 2 Assignment 2</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="clock-body">
+
+    <header class="site-header" style="background: rgba(15, 23, 42, 0.35);">
+        <h1>Digital Clock &amp; Countdown Timer</h1>
+        <p>Live updating local time and countdown to New Year.</p>
+        <nav class="main-nav">
+            <a href="index.html">Practice (All 4)</a>
+            <a href="gallery.html">Assignment 1: Image Gallery</a>
+            <a href="clock.html" class="active">Assignment 2: Clock &amp; Countdown</a>
+        </nav>
+    </header>
+
+    <main class="container clock-wrapper">
+        <div class="glass-card">
+            <h2>Current Local Time</h2>
+            <div class="clock-display" id="clock">00:00:00</div>
+            <div class="date-display" id="date">Loading date...</div>
+        </div>
+
+        <div class="glass-card">
+            <h2 id="countdownTitle">Countdown to New Year 2027</h2>
+            <div class="countdown-grid">
+                <div class="time-box">
+                    <span id="days">00</span>
+                    <small>Days</small>
+                </div>
+                <div class="time-box">
+                    <span id="hours">00</span>
+                    <small>Hours</small>
+                </div>
+                <div class="time-box">
+                    <span id="minutes">00</span>
+                    <small>Minutes</small>
+                </div>
+                <div class="time-box">
+                    <span id="seconds">00</span>
+                    <small>Seconds</small>
+                </div>
+            </div>
+            <div class="countdown-message" id="countdownMessage"></div>
+        </div>
+    </main>
+
+    <footer class="site-footer" style="background: rgba(15, 23, 42, 0.5);">
+        <p>&copy; 2026 Sharanya Mochi | Week 2 – Digital Clock &amp; Countdown</p>
+    </footer>
+
+    <script src="clock.js"></script>
+</body>
+</html>
